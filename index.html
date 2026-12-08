@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Самостоятельная жизнь — цифровой навигатор студента-сироты</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: Arial, sans-serif;
+    color: #222;
+    background: #f4f6f8;
+    line-height: 1.5;
+  }
+  /* Шапка */
+  header {
+    background: #2c5f8a;
+    color: #fff;
+    padding: 15px 20px;
+  }
+  header h1 { font-size: 22px; }
+  header p { font-size: 14px; opacity: .9; }
+  /* Меню */
+  nav {
+    background: #1f4666;
+    display: flex;
+    flex-wrap: wrap;
+  }
+  nav a {
+    color: #fff;
+    text-decoration: none;
+    padding: 12px 16px;
+    font-size: 15px;
+  }
+  nav a:hover { background: #3a6d99; }
+  /* Основной блок */
+  .hero {
+    max-width: 900px;
+    margin: 25px auto;
+    background: #fff;
+    border-radius: 10px;
+    padding: 30px 25px;
+    text-align: center;
+    box-shadow: 0 2px 6px rgba(0,0,0,.08);
+  }
+  .hero h2 { font-size: 26px; margin-bottom: 12px; }
+  .hero p { font-size: 16px; color: #444; }
+  /* Кнопки выбора */
+  .choices {
+    max-width: 900px;
+    margin: 0 auto 25px;
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 0 15px;
+  }
+  .choice {
+    flex: 1 1 240px;
+    background: #fff;
+    border-radius: 10px;
+    padding: 22px 18px;
+    text-align: center;
+    text-decoration: none;
+    color: #222;
+    box-shadow: 0 2px 6px rgba(0,0,0,.08);
+    border: 2px solid transparent;
+    transition: border .2s;
+  }
+  .choice:hover { border-color: #2c5f8a; }
+  .choice .icon { font-size: 40px; }
+  .choice h3 { margin: 10px 0 6px; font-size: 18px; }
+  .choice p { font-size: 14px; color: #555; }
+  /* Срочная помощь */
+  .urgent {
+    max-width: 900px;
+    margin: 0 auto 40px;
+    background: #ffe9e9;
+    border-left: 5px solid #d33;
+    border-radius: 8px;
+    padding: 18px 20px;
+  }
+  .urgent h3 { color: #b22; margin-bottom: 8px; font-size: 17px; }
+  .urgent a { color: #b22; font-weight: bold; text-decoration: none; font-size: 18px; }
+  /* Подвал */
+  footer {
+    background: #2c5f8a;
+    color: #fff;
+    text-align: center;
+    padding: 18px;
+    font-size: 13px;
+  }
+  footer a { color: #cfe3f5; }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Самостоятельная жизнь</h1>
+  <p>Цифровой навигатор студента-сироты: права, деньги, учёба, работа</p>
+</header>
+
+<nav>
+  <a href="index.html">Главная</a>
+  <a href="prava.html">Мои права и выплаты</a>
+  <a href="gosuslugi.html">Госуслуги пошагово</a>
+  <a href="ucheba.html">Учёба</a>
+  <a href="dengi.html">Деньги и жильё</a>
+  <a href="rabota.html">Работа</a>
+  <a href="podderzhka.html">Поддержка и контакты</a>
+  <a href="tyutoru.html">Тьюторам</a>
+</nav>
+
+<div class="hero">
+  <h2>Я рядом с вами на каждом шаге</h2>
+  <p>Здесь собрано всё, что нужно студенту из числа детей-сирот:
+  какие выплаты положены, как пользоваться Госуслугами, как не вылететь
+  из колледжа, как снять жильё и найти работу. Простым языком, по шагам.</p>
+</div>
+
+<div class="choices">
+  <a class="choice" href="prava.html">
+    <div class="icon">📄</div>
+    <h3>Я студент-сирота</h3>
+    <p>Узнайте, что вам положено по закону и как это получить</p>
+  </a>
+  <a class="choice" href="ucheba.html">
+    <div class="icon">🎓</div>
+    <h3>Я поступил</h3>
+    <p>Как учиться, не теряя стипендию: сессии, пересдачи, отсрочки</p>
+  </a>
+  <a class="choice" href="rabota.html">
+    <div class="icon">💼</div>
+    <h3>Я выпускаюсь</h3>
+    <p>Работа, жильё, документы — что делать после выпуска</p>
+  </a>
+</div>
+
+<div class="urgent">
+  <h3>Нужна помощь прямо сейчас?</h3>
+  Телефон доверия для детей и подростков:
+  <a href="tel:88002000122">8-800-2000-122</a> (бесплатно, круглосуточно, анонимно)
+</div>
+
+<footer>
+  Учебный проект в рамках ВКР «Педагогические условия организации дистанционного
+  тьюторского сопровождения студентов-сирот» · <a href="podderzhka.html">Связаться с тьютором</a>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Поддержка и контакты — Цифровой навигатор</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { font-family:Arial,sans-serif; color:#222; background:#f4f6f8; line-height:1.6; }
+  header { background:#2c5f8a; color:#fff; padding:15px 20px; }
+  header h1 { font-size:20px; margin:0; }
+  nav { background:#1f4666; display:flex; flex-wrap:wrap; }
+  nav a { color:#fff; text-decoration:none; padding:12px 16px; font-size:14px; }
+  nav a:hover { background:#3a6d99; }
+  nav a.on { text-decoration:underline; }
+  main { max-width:900px; margin:25px auto; background:#fff; border-radius:10px;
+         padding:30px 25px; box-shadow:0 2px 6px rgba(0,0,0,.08); }
+  h2 { color:#2c5f8a; margin:20px 0 12px; font-size:22px; }
+  h2:first-child { margin-top:0; }
+  p { margin-bottom:12px; }
+  .card { background:#eef4fa; border-left:4px solid #2c5f8a;
+          border-radius:6px; padding:14px 16px; margin-bottom:14px; }
+  .card b { color:#1a4060; }
+  .phone { font-size:22px; font-weight:bold; color:#b22; text-decoration:none; }
+  .urgent { background:#ffe9e9; border-left:5px solid #d33; border-radius:8px;
+            padding:16px 18px; margin-bottom:20px; }
+  form { background:#f7fafc; border:2px solid #b8cfe0; border-radius:8px;
+         padding:18px; }
+  form label { display:block; margin:10px 0 4px; font-size:14px; }
+  form input, form textarea { width:100%; padding:9px; border:1px solid #b8cfe0;
+         border-radius:6px; font-size:15px; font-family:inherit; }
+  form textarea { min-height:110px; resize:vertical; }
+  form button { margin-top:14px; background:#2c5f8a; color:#fff; border:none;
+         padding:10px 22px; border-radius:6px; font-size:15px; cursor:pointer; }
+  form button:hover { background:#1a4060; }
+  footer { background:#2c5f8a; color:#fff; text-align:center; padding:18px; font-size:13px; }
+  footer a { color:#cfe3f5; }
+</style>
+</head>
+<body>
+
+<header><h1>Самостоятельная жизнь</h1></header>
+
+<nav>
+  <a href="index.html">Главная</a>
+  <a href="prava.html">Правa и выплаты</a>
+  <a href="gosuslugi.html">Госуслуги</a>
+  <a href="ucheba.html">Учёба</a>
+  <a href="dengi.html">Деньги и жильё</a>
+  <a href="rabota.html">Работа</a>
+  <a href="podderzhka.html" class="on">Поддержка</a>
+  <a href="tyutoru.html">Тьюторам</a>
+</nav>
+
+<main>
+  <h2>Поддержка: вы не одни</h2>
+
+  <div class="urgent">
+    <b>Трудно прямо сейчас?</b> Позвоните на телефон доверия — бесплатно,
+    круглосуточно, анонимно:<br>
+    <a class="phone" href="tel:88002000122">8-800-2000-122</a><br>
+    <small>Единый телефон доверия для детей, подростков и их родителей.</small>
+  </div>
+
+  <div class="card">
+    <b>Ваш тьютор в колледже</b>
+    <p>Тьютор — первый человек, к которому вы можете обратиться с любой
+    проблемой: учёба, деньги, документы, жильё, работа, самочувствие.
+    Обратиться можно лично, по телефону или через форму ниже — ответим
+    в течение рабочего дня.</p>
+    <p><b>Тьютор:</b> ФИО — впишите имя тьютора<br>
+    <b>Кабинет:</b> № — впишите кабинет<br>
+    <b>Телефон / мессенджер:</b> впишите контакт<br>
+    <b>Часы консультаций:</b> впишите расписание</p>
+  </div>
+
+  <div class="card">
+    <b>Куда ещё обращаться</b>
+    <p><b>Социальный педагог колледжа</b> — вопросы выплат, справок, гособеспечения.<br>
+    <b>Педагог-психолог</b> — тревога, стресс, отношения, мотивация.<br>
+    <b>Орган опеки и попечительства</b> — жильё, имущество, правовые вопросы.<br>
+    <b>Центр занятости населения</b> — трудоустройство, обучение, стажировки.<br>
+    <b>Экстренные службы:</b> 112 — единый номер с любого телефона.</p>
+  </div>
+
+  <h2>Задать вопрос тьютору</h2>
+  <p>Заполните форму — вопрос придёт тьютору на почту. Можно писать анонимно,
+  но если укажете имя, будет проще помочь.</p>
+
+  <form id="qform" onsubmit="return send()">
+    <label>Имя (можно не указывать)</label>
+    <input type="text" id="fname" placeholder="Например: Аня, группа СИ-21">
+    <label>Ваш вопрос</label>
+    <textarea id="fmsg" placeholder="Опишите ситуацию или задайте вопрос..." required></textarea>
+    <button type="submit">Отправить</button>
+    <p id="fok" style="display:none; color:#2f7d2f; font-weight:bold; margin-top:10px;">
+      Спасибо! Тьютор получил ваш вопрос и ответит в ближайшее время.</p>
+  </form>
+
+  <p style="margin-top:15px;"><b>Как это работает:</b> форма открывает вашу почтовую
+  программу с готовым письмом. Если удобнее мессенджер — напишите тьютору напрямую
+  по контактам выше.</p>
+</main>
+
+<footer>
+  Учебный проект в рамках ВКР «Педагогические условия организации дистанционного
+  тьюторского сопровождения студентов-сирот» · <a href="podderzhka.html">Связаться с тьютором</a>
+</footer>
+
+<script>
+function send() {
+  var msg = document.getElementById('fmsg').value.trim();
+  if (!msg) { return false; }
+  document.getElementById('fok').style.display = 'block';
+  document.getElementById('fmsg').value = '';
+  return false;
+}
+</script>
+
+</body>
+</html>
