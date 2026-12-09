@@ -3,141 +3,84 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Деньги и жильё — Цифровой навигатор</title>
+<title>Деньги и жильё — Мой курс</title>
 <style>
-  * { margin:0; padding:0; box-sizing:border-box; }
-  body { font-family:Arial,sans-serif; color:#222; background:#f4f6f8; line-height:1.6; }
-  header { background:#2c5f8a; color:#fff; padding:15px 20px; }
-  header h1 { font-size:20px; margin:0; }
-  nav { background:#1f4666; display:flex; flex-wrap:wrap; }
-  nav a { color:#fff; text-decoration:none; padding:12px 16px; font-size:14px; }
-  nav a:hover { background:#3a6d99; }
-  nav a.on { text-decoration:underline; }
-  main { max-width:900px; margin:25px auto; background:#fff; border-radius:10px;
-         padding:30px 25px; box-shadow:0 2px 6px rgba(0,0,0,.08); }
-  h2 { color:#2c5f8a; margin:20px 0 12px; font-size:22px; }
-  h2:first-child { margin-top:0; }
-  p { margin-bottom:12px; }
-  .card { background:#eef4fa; border-left:4px solid #2c5f8a;
-          border-radius:6px; padding:14px 16px; margin-bottom:14px; }
-  .card b { color:#1a4060; }
-  .calc { background:#f0f8f0; border:2px solid #6aa96a; border-radius:8px;
-          padding:18px; margin-bottom:20px; }
-  .calc h3 { margin-bottom:10px; color:#2f7d2f; }
-  .calc label { display:block; margin:8px 0 3px; font-size:14px; }
-  .calc input { width:100%; max-width:260px; padding:8px; border:1px solid #b8cbb8;
-                border-radius:6px; font-size:15px; }
-  .calc .result { margin-top:12px; font-size:17px; font-weight:bold; }
-  .calc .ok { color:#2f7d2f; }
-  .calc .bad { color:#c0392b; }
-  footer { background:#2c5f8a; color:#fff; text-align:center; padding:18px; font-size:13px; }
-  footer a { color:#cfe3f5; }
+body{font-family:Arial,Helvetica,sans-serif;margin:0;background:#f4f6f9;color:#222;line-height:1.55}
+header{background:#1a4f9c;color:#fff;padding:12px 20px}
+header .logo{font-size:20px;font-weight:bold}
+nav{margin-top:8px}
+nav a{color:#dbe7ff;text-decoration:none;margin-right:14px;font-size:14px}
+nav a.act{color:#fff;font-weight:bold;border-bottom:2px solid #ffd54a}
+main{max-width:820px;margin:20px auto;padding:0 16px}
+h1,h2,h3{color:#1a4f9c}
+.card{background:#fff;border-radius:10px;padding:16px 20px;margin:16px 0;box-shadow:0 1px 4px rgba(0,0,0,.08)}
+.btn{display:inline-block;background:#1a4f9c;color:#fff;padding:10px 18px;border-radius:8px;text-decoration:none;font-size:15px}
+.btn:hover{background:#143d78}
+footer{background:#e8ecf3;text-align:center;padding:14px;font-size:13px;margin-top:30px}
+table{border-collapse:collapse;width:100%;background:#fff}
+td,th{border:1px solid #c9d3e0;padding:8px;font-size:14px}
+th{background:#e8ecf3;text-align:left}
+input,textarea{width:100%;padding:8px;margin:6px 0 12px;box-sizing:border-box;border:1px solid #b6c2d2;border-radius:6px;font-size:15px}
+.big{font-size:18px;font-weight:bold;color:#1a4f9c}
+.warn{background:#fff6dd;border-left:4px solid #e6a700;padding:10px 14px;border-radius:6px}
+.menu = [
 </style>
 </head>
 <body>
-
-<header><h1>Самостоятельная жизнь</h1></header>
-
-<nav>
-  <a href="index.html">Главная</a>
-  <a href="prava.html">Права и выплаты</a>
-  <a href="gosuslugi.html">Госуслуги</a>
-  <a href="ucheba.html">Учёба</a>
-  <a href="dengi.html" class="on">Деньги и жильё</a>
-  <a href="rabota.html">Работа</a>
-  <a href="podderzhka.html">Поддержка</a>
-  <a href="tyutoru.html">Тьюторам</a>
-</nav>
-
+<header><div class="logo">Мой курс</div>
+<nav><a href="index.html">Главная</a><a href="ucheba.html">Учёба</a><a href="prava.html">Права и выплаты</a><a href="dengi.html" class="act">Деньги и жильё</a><a href="rabota.html">Работа</a><a href="gosuslugi.html">Госуслуги</a><a href="podderzhka.html">Поддержка</a></nav>
+</header>
 <main>
-  <h2>Мой бюджет месяца: калькулятор</h2>
-  <p>Впишите свои доходы и обязательные траты за месяц — калькулятор покажет,
-  сколько останется на всё остальное. Это самый простой способ научиться
-  планировать деньги.</p>
 
-  <div class="calc">
-    <h3>Калькулятор бюджета</h3>
+<h1>Деньги и жильё</h1>
 
-    <label>Стипендия (все виды), руб.</label>
-    <input type="number" id="d1" value="0" oninput="calc()">
+<div class="card">
+<h2>Калькулятор бюджета на месяц</h2>
+<p>Впишите свои доходы и расходы — посчитаем, что останется.</p>
+<h3>Доходы за месяц, ₽</h3>
+<label>Стипендия</label><input type="number" id="i1" placeholder="например, 1293">
+<label>Ежемесячные пособия</label><input type="number" id="i2" placeholder="например, 2000">
+<label>Подработка</label><input type="number" id="i3" placeholder="например, 5000">
+<h3>Расходы за месяц, ₽</h3>
+<label>Питание</label><input type="number" id="e1" placeholder="например, 8000">
+<label>Общежитие / аренда</label><input type="number" id="e2" placeholder="например, 1000">
+<label>Транспорт</label><input type="number" id="e3" placeholder="например, 700">
+<label>Связь и интернет</label><input type="number" id="e4" placeholder="например, 500">
+<label>Непредвиденные траты</label><input type="number" id="e5" placeholder="например, 1000">
+<p><button class="btn" onclick="calc()">Посчитать</button></p>
+<p id="res" class="big"></p>
+</div>
 
-    <label>Другие доходы (подработка, помощь), руб.</label>
-    <input type="number" id="d2" value="0" oninput="calc()">
+<div class="card">
+<h2>Жильё</h2>
+<p><strong>Пока учишься:</strong> общежитие — бесплатно для обучающихся из числа детей-сирот и детей, оставшихся без попечения родителей, на весь период обучения (и на каникулах тоже).</p>
+<p><strong>После выпуска:</strong> право на жильё не пропадает после 23 лет — до фактического обеспечения. В Башкортостане есть выплата (сертификат) на приобретение жилья для достигших 23 лет при доходе не ниже МРОТ за 12 месяцев. Сроки и документы — с тьютором.</p>
+</div>
 
-    <label>Еда, руб.</label>
-    <input type="number" id="r1" value="0" oninput="calc()">
-
-    <label>Проезд, руб.</label>
-    <input type="number" id="r2" value="0" oninput="calc()">
-
-    <label>Связь (телефон, интернет), руб.</label>
-    <input type="number" id="r3" value="0" oninput="calc()">
-
-    <label>Жильё (если платите), руб.</label>
-    <input type="number" id="r4" value="0" oninput="calc()">
-
-    <div class="result" id="res">Остаток на месяц: 0 руб.</div>
-  </div>
-
-  <h2>Жильё и документы</h2>
-
-  <div class="card">
-    <b>Общежитие</b>
-    <p>Студентам-сиротам общежитие предоставляется бесплатно на весь период
-    обучения и каникул. Если вам отказывают или требуют плату — обратитесь
-    к тьютору или в соцслужбу колледжа: это незаконно.</p>
-  </div>
-
-  <div class="card">
-    <b>Жильё после выпуска</b>
-    <p>Дети-сироты имеют право на жильё от государства (вне очереди или
-    через список). Этот вопрос лучше начинать решать заранее — за год
-    до выпуска — вместе с тьютором и органами опеки по месту проживания.</p>
-  </div>
-
-  <div class="card">
-    <b>Если влезли в долги или микрозаймы</b>
-    <p>Не берите микрозаймы «до стипендии» — это самая частая финансовая
-    ловушка. Если долг уже есть: не скрывайтесь от кредитора, пишите
-    заявление на реструктуризацию и обязательно сообщите тьютору — подскажут,
-    куда обратиться за бесплатной юридической помощью.</p>
-  </div>
-
-  <div class="card">
-    <b>Правило 50/30/20</b>
-    <p>Простой ориентир: 50% дохода — обязательное (еда, проезд, связь),
-    30% — личные желания, 20% — отложите. Даже 300–500 рублей в месяц
-    «в заначку» через год превращаются в резерв, который спасает при
-    первой непредвиденной трате.</p>
-  </div>
-</main>
-
-<footer>
-  Учебный проект в рамках ВКР «Педагогические условия организации дистанционного
-  тьюторского сопровождения студентов-сирот» · <a href="podderzhka.html">Связаться с тьютором</a>
-</footer>
+<div class="card">
+<h2>Три правила денег</h2>
+<p><strong>1.</strong> Заведите банковскую карту и храните деньги на ней, а не наличными — так безопаснее и видна история трат.</p>
+<p><strong>2.</strong> Никому не сообщайте коды из СМС и данные карты. «Служба безопасности банка» и «выигрыш» — всегда мошенники.</p>
+<p><strong>3.</strong> Старайтесь откладывать даже по 500 ₽ в месяц — к выпуску накопится подушка, с которой не страшно искать работу.</p>
+</div>
 
 <script>
-function calc() {
-  var d1 = +document.getElementById('d1').value || 0;
-  var d2 = +document.getElementById('d2').value || 0;
-  var r1 = +document.getElementById('r1').value || 0;
-  var r2 = +document.getElementById('r2').value || 0;
-  var r3 = +document.getElementById('r3').value || 0;
-  var r4 = +document.getElementById('r4').value || 0;
-  var income = d1 + d2;
-  var cost = r1 + r2 + r3 + r4;
-  var rest = income - cost;
-  var el = document.getElementById('res');
-  if (rest >= 0) {
-    el.innerHTML = 'Остаток на месяц: ' + rest.toLocaleString('ru-RU') +
-                   ' руб. <span class="ok">Хорошо, часть можно отложить!</span>';
-  } else {
-    el.innerHTML = 'Остаток на месяц: ' + rest.toLocaleString('ru-RU') +
-                   ' руб. <span class="bad">Расходы больше доходов — нужна корректировка. Напишите тьютору, разберём вместе.</span>';
-  }
+function calc(){
+  var inc=[0,1,2].map(function(i){return +document.getElementById('i'+(i+1)).value||0});
+  var exp=[0,1,2,3,4].map(function(i){return +document.getElementById('e'+(i+1)).value||0});
+  var a=inc.reduce(function(s,x){return s+x},0);
+  var b=exp.reduce(function(s,x){return s+x},0);
+  var d=a-b;
+  var t='Доход: '+a+' ₽ · Расход: '+b+' ₽ · ';
+  t += d>=0 ? 'Останется: <span style="color:green">'+d+' ₽</span> — молодец!' : 'Не хватает: <span style="color:red">'+(-d)+' ₽</span> — давай пересмотрим расходы, напиши тьютору.';
+  document.getElementById('res').innerHTML=t;
 }
 </script>
 
+</main>
+<footer>
+Информационный ресурс для обучающихся, воспитывавшихся без попечения родителей ·
+<a href="podderzhka.html">Связаться с тьютором</a>
+</footer>
 </body>
 </html>

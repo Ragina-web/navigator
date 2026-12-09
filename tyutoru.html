@@ -3,113 +3,75 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Тьюторам — Цифровой навигатор</title>
+<title>Тьюторам — Мой курс</title>
 <style>
-  * { margin:0; padding:0; box-sizing:border-box; }
-  body { font-family:Arial,sans-serif; color:#222; background:#f4f6f8; line-height:1.6; }
-  header { background:#2c5f8a; color:#fff; padding:15px 20px; }
-  header h1 { font-size:20px; margin:0; }
-  nav { background:#1f4666; display:flex; flex-wrap:wrap; }
-  nav a { color:#fff; text-decoration:none; padding:12px 16px; font-size:14px; }
-  nav a:hover { background:#3a6d99; }
-  nav a.on { text-decoration:underline; }
-  main { max-width:900px; margin:25px auto; background:#fff; border-radius:10px;
-         padding:30px 25px; box-shadow:0 2px 6px rgba(0,0,0,.08); }
-  h2 { color:#2c5f8a; margin:20px 0 12px; font-size:22px; }
-  h2:first-child { margin-top:0; }
-  p { margin-bottom:12px; }
-  .card { background:#eef4fa; border-left:4px solid #2c5f8a;
-          border-radius:6px; padding:14px 16px; margin-bottom:14px; }
-  .card b { color:#1a4060; }
-  ul, ol { margin:0 0 12px 25px; }
-  li { margin-bottom:6px; }
-  footer { background:#2c5f8a; color:#fff; text-align:center; padding:18px; font-size:13px; }
-  footer a { color:#cfe3f5; }
+body{font-family:Arial,Helvetica,sans-serif;margin:0;background:#f4f6f9;color:#222;line-height:1.55}
+header{background:#1a4f9c;color:#fff;padding:12px 20px}
+header .logo{font-size:20px;font-weight:bold}
+nav{margin-top:8px}
+nav a{color:#dbe7ff;text-decoration:none;margin-right:14px;font-size:14px}
+nav a.act{color:#fff;font-weight:bold;border-bottom:2px solid #ffd54a}
+main{max-width:820px;margin:20px auto;padding:0 16px}
+h1,h2,h3{color:#1a4f9c}
+.card{background:#fff;border-radius:10px;padding:16px 20px;margin:16px 0;box-shadow:0 1px 4px rgba(0,0,0,.08)}
+.btn{display:inline-block;background:#1a4f9c;color:#fff;padding:10px 18px;border-radius:8px;text-decoration:none;font-size:15px}
+.btn:hover{background:#143d78}
+footer{background:#e8ecf3;text-align:center;padding:14px;font-size:13px;margin-top:30px}
+table{border-collapse:collapse;width:100%;background:#fff}
+td,th{border:1px solid #c9d3e0;padding:8px;font-size:14px}
+th{background:#e8ecf3;text-align:left}
+input,textarea{width:100%;padding:8px;margin:6px 0 12px;box-sizing:border-box;border:1px solid #b6c2d2;border-radius:6px;font-size:15px}
+.big{font-size:18px;font-weight:bold;color:#1a4f9c}
+.warn{background:#fff6dd;border-left:4px solid #e6a700;padding:10px 14px;border-radius:6px}
+.menu = [
 </style>
 </head>
 <body>
-
-<header><h1>Самостоятельная жизнь</h1></header>
-
-<nav>
-  <a href="index.html">Главная</a>
-  <a href="prava.html">Правa и выплаты</a>
-  <a href="gosuslugi.html">Госуслуги</a>
-  <a href="ucheba.html">Учёба</a>
-  <a href="dengi.html">Деньги и жильё</a>
-  <a href="rabota.html">Работа</a>
-  <a href="podderzhka.html">Поддержка</a>
-  <a href="tyutoru.html" class="on">Тьюторам</a>
-</nav>
-
+<header><div class="logo">Мой курс</div>
+<nav><a href="index.html">Главная</a><a href="ucheba.html">Учёба</a><a href="prava.html">Права и выплаты</a><a href="dengi.html">Деньги и жильё</a><a href="rabota.html">Работа</a><a href="gosuslugi.html">Госуслуги</a><a href="podderzhka.html">Поддержка</a></nav>
+</header>
 <main>
-  <h2>Методическая страница для тьютора</h2>
-  <p>Раздел — методическая основа дистанционного тьюторского сопровождения
-  студентов из числа детей-сирот и детей, оставшихся без попечения родителей.
-  Здесь собраны алгоритмы работы, встроенные в данный сайт.</p>
 
-  <div class="card">
-    <b>Цикл сопровождения (5 этапов)</b>
-    <ol>
-      <li><b>Диагностика.</b> Первая встреча-интервью: жизненная ситуация,
-      ожидания, страхи, цифровая готовность (есть ли устройство, интернет,
-      навыки работы с Госуслугами). Заполнение карты сопровождения.</li>
-      <li><b>Целеполагание.</b> Совместная разработка индивидуального плана:
-      учебные цели + цели подготовки к самостоятельной жизни (документы,
-      бюджет, трудоустройство).</li>
-      <li><b>Текущее сопровождение.</b> Регулярные онлайн-консультации
-      (раз в 2 недели), асинхронная поддержка в мессенджере, разбор
-      страниц этого сайта как «повод для разговора» (например: прошли
-      вместе раздел «Деньги» — построили личный бюджет).</li>
-      <li><b>Промежуточная рефлексия.</b> Листы самооценки, шкалирование
-      готовности («что мешает сдвинуться на единицу вверх?»).</li>
-      <li><b>Итоговая рефлексия и переход.</b> Подготовка к выпуску:
-      жильё, выплаты при выпуске, трудоустройство, план на первый год
-      самостоятельной жизни.</li>
-    </ol>
-  </div>
+<h1>Раздел для тьюторов</h1>
 
-  <div class="card">
-    <b>Как использовать сайт в сопровождении</b>
-    <ul>
-      <li>На первой встрече дайте студенту ссылку и предложите пройти
-      раздел «Мои права» — проверка стартовой осведомлённости.</li>
-      <li>Раздел «Госуслуги» — материал для практического занятия:
-      студент регистрируется/подтверждает учётную запись под вашим
-      наблюдением.</li>
-      <li>Калькулятор бюджета — обязательное упражнение цикла
-      «финансовая самостоятельность»: заполняется вместе, обсуждаются
-      рецидивные ловушки (микрозаймы).</li>
-      <li>Раздел «Поддержка» — закрепление «первой линии помощи»:
-      студент должен уметь назвать, к кому и как обратиться.</li>
-    </ul>
-  </div>
+<div class="card">
+<h2>О проекте</h2>
+<p>Информационно-сервисный ресурс создан для организации дистанционного тьюторского сопровождения обучающихся из числа детей-сирот и детей, оставшихся без попечения родителей, в системе профессионального обучения (СПО). Цель — подготовка к самостоятельной жизни: финансы, жильё, трудоустройство, цифровые сервисы, правовая грамотность.</p>
+</div>
 
-  <div class="card">
-    <b>Принципы работы со студентами-сиротами</b>
-    <ul>
-      <li>Индивидуализация: не «меры для всех сирот», а план конкретного
-      человека с его ресурсами и рисками.</li>
-      <li>Опора на субъектность: не делать за студента, а делать вместе
-      и постепенно ослаблять опору.</li>
-      <li>Доверительность: предсказуемость, безоценочность, сдержанные
-      обещания (обещали — сделали).</li>
-      <li>Конфиденциальность: сведения о статусе используются только
-      для сопровождения.</li>
-      <li>Сетевое взаимодействие: координация с психологом, соцпедагогом,
-      опекой, центром занятости.</li>
-    </ul>
-  </div>
+<div class="card">
+<h2>Принципы сопровождения</h2>
+<ul>
+<li><strong>Доступность:</strong> связь по телефону, Telegram и почте, приём дважды в неделю плюс онлайн в любое время.</li>
+<li><strong>Ненавязчивость:</strong> студент сам решает, когда обращаться; тьютор — проводник, а не контролёр.</li>
+<li><strong>Практичность:</strong> каждая страница отвечает на конкретный вопрос «как сделать», а не «почему важно».</li>
+<li><strong>Правовая точность:</strong> формулировки опираются на ФЗ № 159-ФЗ и региональные акты Башкортостана.</li>
+</ul>
+</div>
 
-  <p>Раздел разработан в рамках выпускной квалификационной работы
-  «Педагогические условия организации дистанционного тьюторского сопровождения
-  студентов-сирот в системе профессионального обучения для подготовки
-  к самостоятельной жизни».</p>
+<div class="card">
+<h2>Этапы сопровождения</h2>
+<ul>
+<li><strong>Адаптация</strong> (1 курс): знакомство, навигация по ресурсу, запуск привычек — Госуслуги, бюджет.</li>
+<li><strong>Стабильность</strong> (2 курс): контроль успеваемости, подработка, участие в мероприятиях.</li>
+<li><strong>Выпуск</strong> (3–4 курс): документы на жильё, трудоустройство, пособие через центр занятости, сопровождение первые полгода после выпуска.</li>
+</ul>
+</div>
+
+<div class="card">
+<h2>Что может тьютор</h2>
+<p>Помочь с документами и заявлениями, объяснить права, соединить с соцпедагогом и психологом, помочь с резюме и выбором вакансий, быть на связи в трудной ситуации. Тьютор <strong>не заменяет</strong> органы опеки, комиссию по делам несовершеннолетних и других специалистов — он связующее звено.</p>
+</div>
+
+<div class="card">
+<h2>Терминология</h2>
+<p>В работе используются понятия: «дети-сироты», «дети, оставшиеся без попечения родителей», «лица из числа детей-сирот и детей, оставшихся без попечения родителей» (ФЗ № 159-ФЗ от 21.12.1996). Статус — правовая категория, а не личностная характеристика; в коммуникации со студентами предпочтительны нейтральные формулировки.</p>
+</div>
+
 </main>
-
 <footer>
-  Учебный проект в рамках ВКР · <a href="podderzhka.html">Связаться с тьютором</a>
+Информационный ресурс для обучающихся, воспитывавшихся без попечения родителей ·
+<a href="podderzhka.html">Связаться с тьютором</a>
 </footer>
-
 </body>
 </html>
