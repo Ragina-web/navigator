@@ -1,81 +1,77 @@
 <!DOCTYPE html>
-<html lang="ru">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Права и выплаты — Мой курс</title>
-<style>
-body{font-family:Arial,Helvetica,sans-serif;margin:0;background:#f4f6f9;color:#222;line-height:1.55}
-header{background:#1a4f9c;color:#fff;padding:12px 20px}
-header .logo{font-size:20px;font-weight:bold}
-nav{margin-top:8px}
-nav a{color:#dbe7ff;text-decoration:none;margin-right:14px;font-size:14px}
-nav a.act{color:#fff;font-weight:bold;border-bottom:2px solid #ffd54a}
-main{max-width:820px;margin:20px auto;padding:0 16px}
-h1,h2,h3{color:#1a4f9c}
-.card{background:#fff;border-radius:10px;padding:16px 20px;margin:16px 0;box-shadow:0 1px 4px rgba(0,0,0,.08)}
-.btn{display:inline-block;background:#1a4f9c;color:#fff;padding:10px 18px;border-radius:8px;text-decoration:none;font-size:15px}
-.btn:hover{background:#143d78}
-footer{background:#e8ecf3;text-align:center;padding:14px;font-size:13px;margin-top:30px}
-table{border-collapse:collapse;width:100%;background:#fff}
-td,th{border:1px solid #c9d3e0;padding:8px;font-size:14px}
-th{background:#e8ecf3;text-align:left}
-input,textarea{width:100%;padding:8px;margin:6px 0 12px;box-sizing:border-box;border:1px solid #b6c2d2;border-radius:6px;font-size:15px}
-.big{font-size:18px;font-weight:bold;color:#1a4f9c}
-.warn{background:#fff6dd;border-left:4px solid #e6a700;padding:10px 14px;border-radius:6px}
-.menu = [
-</style>
-</head>
-<body>
-<header><div class="logo">Мой курс</div>
-<nav><a href="index.html">Главная</a><a href="ucheba.html">Учёба</a><a href="prava.html" class="act">Права и выплаты</a><a href="dengi.html">Деньги и жильё</a><a href="rabota.html">Работа</a><a href="gosuslugi.html">Госуслуги</a><a href="podderzhka.html">Поддержка</a></nav>
-</header>
-<main>
+<html lang="ru"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Мой курс — Права</title><style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Segoe UI',Roboto,Arial,sans-serif;background:#f4f4fb;color:#2b2b3a;line-height:1.6}
+a{color:#7c3aed}
+.container{max-width:960px;margin:0 auto;padding:0 16px}
+header{background:linear-gradient(120deg,#7c3aed,#ec4899);color:#fff;padding:20px 0 14px;box-shadow:0 4px 18px rgba(124,58,237,.35);position:sticky;top:0;z-index:100}
+.logo{font-size:1.5rem;font-weight:800;letter-spacing:.5px}
+nav{margin-top:10px;display:flex;flex-wrap:wrap;gap:6px}
+nav a{color:#fff;text-decoration:none;padding:7px 13px;border-radius:999px;background:rgba(255,255,255,.16);font-size:.9rem;transition:.2s}
+nav a:hover,nav a.active{background:rgba(255,255,255,.35)}
+.hero{background:linear-gradient(120deg,#7c3aed,#ec4899);color:#fff;padding:46px 0;border-radius:0 0 30px 30px;margin-bottom:26px}
+.hero h1{font-size:2rem;margin-bottom:10px}
+.hero p{max-width:640px;font-size:1.05rem;opacity:.95}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin:20px 0}
+.card{background:#fff;border-radius:18px;padding:20px;box-shadow:0 6px 18px rgba(40,40,80,.08);transition:.2s}
+.card:hover{transform:translateY(-4px);box-shadow:0 10px 24px rgba(40,40,80,.14)}
+.card .ico{font-size:2rem;margin-bottom:8px}
+.card h3{margin-bottom:6px;color:#1f1f33}
+.btn{display:inline-block;background:linear-gradient(120deg,#7c3aed,#ec4899);color:#fff;text-decoration:none;padding:12px 24px;border-radius:999px;font-weight:600;margin-top:10px;box-shadow:0 4px 14px rgba(124,58,237,.3);transition:.2s}
+.btn:hover{transform:scale(1.04)}
+h2{color:#5b21b6;margin:26px 0 12px}
+.section{background:#fff;border-radius:18px;padding:22px;margin:16px 0;box-shadow:0 6px 18px rgba(40,40,80,.08)}
+ul.clean{list-style:none}
+ul.clean li{padding:6px 0 6px 26px;position:relative}
+ul.clean li:before{content:"✅";position:absolute;left:0}
+.tip{background:#f3e8ff;border-left:4px solid #7c3aed;padding:12px 16px;border-radius:10px;margin:12px 0}
+table{width:100%;border-collapse:collapse;margin:12px 0}
+th,td{padding:9px 10px;text-align:left;border-bottom:1px solid #eee}
+th{background:#f3e8ff;color:#5b21b6}
+footer{margin-top:34px;padding:22px 16px;text-align:center;font-size:.88rem;color:#666}
+input,textarea,button{font-family:inherit;font-size:1rem;padding:10px;border:1px solid #ddd;border-radius:10px;width:100%;margin:6px 0}
+button{background:linear-gradient(120deg,#7c3aed,#ec4899);color:#fff;border:none;font-weight:600;cursor:pointer;padding:13px}
+@media(max-width:600px){.hero h1{font-size:1.5rem}}
+</style></head><body>
+<div class="container"><header>
+<div class="logo">🎓 Мой курс</div>
+<nav><a href="index.html">Главная</a><a href="ucheba.html">Учёба</a><a href="prava.html" class="active">Права</a><a href="dengi.html">Деньги</a><a href="rabota.html">Работа</a><a href="gosuslugi.html">Госуслуги</a><a href="podderzhka.html">Поддержка</a><a href="tyutoru.html">Тьюторам</a></nav></header></div>
 
-<h1>Права и выплаты (Республика Башкортостан)</h1>
-
-<div class="card">
-<h2>Что тебе положено</h2>
-<p>Права и выплаты регулируются Федеральным законом № 159-ФЗ и региональными актами Башкортостана. Суммы ниже — ориентировочные на 2026 год.</p>
+<div class="container"><div class="section">
+<h2>⚖️ Твои права — по закону № 159-ФЗ</h2>
+<ul class="clean">
+<li>Бесплатное обучение и стипендия с надбавкой.</li>
+<li>Полное государственное обеспечение (питание, обмундирование) до конца обучения.</li>
+<li>Бесплатный проезд в городском и пригородном транспорте.</li>
+<li>Льготное (или бесплатное) пользование услугами связи и культурно-зрелищными учреждениями.</li>
+<li>Гарантии при трудоустройстве: ежегодный оплачиваемый отпуск 31 календарный день.</li>
+<li>Право на жильё сохраняется и после 23 лет — до фактического обеспечения.</li>
+</ul>
 </div>
-
-<div class="card">
-<h2>Ежемесячное содержание</h2>
-<table>
-<tr><th>Выплата</th><th>Размер</th></tr>
-<tr><td>Питание в учебный день</td><td>459,83 ₽</td></tr>
-<tr><td>Питание в выходные и каникулы</td><td>505,81 ₽</td></tr>
-<tr><td>Одежда, обувь, мягкий инвентарь</td><td>50 000–59 000 ₽ в год (зависит от колледжа)</td></tr>
-<tr><td>Учебная литература</td><td>около 3 879 ₽ в год</td></tr>
+<div class="section">
+<h2>💰 Выплаты при выпуске (Башкортостан, 2026)</h2>
+<table><tr><th>Выплата</th><th>Сумма</th></tr>
+<tr><td>Комплект одежды и оборудования (девушки)</td><td>около <b>98 835 ₽</b></td></tr>
+<tr><td>Комплект одежды и оборудования (юноши)</td><td>около <b>87 139 ₽</b></td></tr>
+<tr><td>Единовременное пособие при выпуске</td><td><b>500 ₽</b></td></tr>
 </table>
+<div class="tip">💡 Точные суммы в каждом колледже немного отличаются — перед выпуском уточни у соцпедагога, чтобы не потерять выплаты.</div>
 </div>
-
-<div class="card">
-<h2>При выпуске из колледжа</h2>
-<table>
-<tr><th>Выплата</th><th>Размер</th></tr>
-<tr><td>Комплект одежды и оборудования (девушки)</td><td>около 98 835 ₽</td></tr>
-<tr><td>Комплект одежды и оборудования (юноши)</td><td>около 87 139 ₽</td></tr>
-<tr><td>Единовременное пособие при выпуске</td><td>по нормам региона</td></tr>
-</table>
-<p class="warn">Точные суммы отличаются в разных колледжах — обязательно уточните у соцпедагога или тьютора перед выпуском.</p>
+<div class="section">
+<h2>🏠 Право на жильё</h2>
+<p>Если жильё не было закреплено за тобой ранее, после выпуска тебя обязаны обеспечить жилым помещением по договору найма специализированного жилья. В Башкортостане для тех, кому исполнилось 23 года, действует также выплата на приобретение жилья — при доходе не ниже МРОТ за последние 12 месяцев.</p>
+<p>Куда обращаться: орган опеки и попечительства по месту жительства или МФЦ. Заявление можно подать и через <a href="gosuslugi.html">Госуслуги</a>.</p>
 </div>
+<div class="section">
+<h2>📞 Куда звонить, если права нарушают</h2>
+<ul class="clean">
+<li>Прокуратура Республики Башкортостан: <a href="tel:+73472861441">+7 (347) 286-14-41</a></li>
+<li>Уполномоченный по правам ребёнка в РБ: <a href="tel:+73472804753">+7 (347) 280-47-53</a></li>
+<li>Всероссийский телефон доверия для детей: <a href="tel:88002000122">8-800-2000-122</a> (бесплатно, круглосуточно)</li>
+</ul>
+</div></div>
 
-<div class="card">
-<h2>Жильё</h2>
-<p>Право на жильё сохраняется <strong>и после 23 лет</strong> — до фактического обеспечения жилым помещением. В Башкортостане действует механизм выплаты (сертификата) на приобретение жилья для достигших 23 лет — при условии дохода не ниже МРОТ за последние 12 месяцев.</p>
-<p>Это тема со сроками и документами — поэтому <strong>обсудите её с тьютором заранее</strong>, не дожидаясь выпуска.</p>
-</div>
-
-<div class="card">
-<h2>Другие льготы</h2>
-<p>Льготы на проезд, бесплатные лекарства до определённого возраста, путёвки и оздоровление — перечень меняется, актуальный список даст соцпедагог колледжа. Главное правило: <strong>не стесняйтесь спрашивать</strong> — это ваша законная поддержка.</p>
-</div>
-
-</main>
-<footer>
-Информационный ресурс для обучающихся, воспитывавшихся без попечения родителей ·
-<a href="podderzhka.html">Связаться с тьютором</a>
-</footer>
-</body>
-</html>
+<footer><div class="container">Информационный ресурс для обучающихся, воспитывавшихся без попечения родителей · <a href="podderzhka.html">Связаться с тьютором</a><br>Проект в рамках ВКР · Уфа, Республика Башкортостан · 2026</div></footer>
+</body></html>
