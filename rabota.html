@@ -14,13 +14,14 @@ nav a:hover,nav a.active{background:rgba(255,255,255,.35)}
 .hero{background:linear-gradient(120deg,#7c3aed,#ec4899);color:#fff;padding:46px 0;border-radius:0 0 30px 30px;margin-bottom:26px}
 .hero h1{font-size:2rem;margin-bottom:10px}
 .hero p{max-width:640px;font-size:1.05rem;opacity:.95}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin:20px 0}
 .card{background:#fff;border-radius:18px;padding:20px;box-shadow:0 6px 18px rgba(40,40,80,.08);transition:.2s}
 .card:hover{transform:translateY(-4px);box-shadow:0 10px 24px rgba(40,40,80,.14)}
 .card .ico{font-size:2rem;margin-bottom:8px}
 .card h3{margin-bottom:6px;color:#1f1f33}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin:20px 0}
 .btn{display:inline-block;background:linear-gradient(120deg,#7c3aed,#ec4899);color:#fff;text-decoration:none;padding:12px 24px;border-radius:999px;font-weight:600;margin-top:10px;box-shadow:0 4px 14px rgba(124,58,237,.3);transition:.2s}
 .btn:hover{transform:scale(1.04)}
+.btn.green{background:linear-gradient(120deg,#0ea5e9,#2563eb);box-shadow:0 4px 14px rgba(37,99,235,.3)}
 h2{color:#5b21b6;margin:26px 0 12px}
 .section{background:#fff;border-radius:18px;padding:22px;margin:16px 0;box-shadow:0 6px 18px rgba(40,40,80,.08)}
 ul.clean{list-style:none}
@@ -31,42 +32,68 @@ table{width:100%;border-collapse:collapse;margin:12px 0}
 th,td{padding:9px 10px;text-align:left;border-bottom:1px solid #eee}
 th{background:#f3e8ff;color:#5b21b6}
 footer{margin-top:34px;padding:22px 16px;text-align:center;font-size:.88rem;color:#666}
-input,textarea,button{font-family:inherit;font-size:1rem;padding:10px;border:1px solid #ddd;border-radius:10px;width:100%;margin:6px 0}
-button{background:linear-gradient(120deg,#7c3aed,#ec4899);color:#fff;border:none;font-weight:600;cursor:pointer;padding:13px}
 @media(max-width:600px){.hero h1{font-size:1.5rem}}
 </style></head><body>
-<div class="container"><header>
+<header><div class="container">
 <div class="logo">🎓 Мой курс</div>
-<nav><a href="index.html">Главная</a><a href="ucheba.html">Учёба</a><a href="prava.html">Права</a><a href="dengi.html">Деньги</a><a href="rabota.html" class="active">Работа</a><a href="gosuslugi.html">Госуслуги</a><a href="podderzhka.html">Поддержка</a><a href="tyutoru.html">Тьюторам</a></nav></header></div>
+<nav><a href="index.html">Главная</a><a href="ucheba.html">Учёба</a><a href="prava.html">Права</a><a href="dengi.html">Деньги</a><a href="rabota.html" class="active">Работа</a><a href="gosuslugi.html">Госуслуги</a><a href="podderzhka.html">Поддержка</a><a href="tyutoru.html">Тьюторам</a></nav></div></header>
 
-<div class="container"><div class="section">
-<h2>💼 С чего начать поиск работы</h2>
+<div class="container"><div class="hero">
+<h1>💼 Работа и карьера</h1>
+<p>Выпускнику без поддержки родителей искать первую работу тяжелее — но государство даёт особые гарантии. Здесь всё по шагам: куда обращаться, какие выплаты ждать и как не попасть в неприятности.</p>
+</div>
+
+<div class="section">
+<h2>🏛 Республиканский центр занятости населения (Уфа)</h2>
+<p>Главное место, где помогают найти работу, бесплатно обучить профессии и оформить выплаты.</p>
+<table>
+<tr><th>Что</th><th>Данные</th></tr>
+<tr><td>Сайт</td><td><a href="https://rczn.bashkortostan.ru/" target="_blank">rczn.bashkortostan.ru</a></td></tr>
+<tr><td>Телефон</td><td><a href="tel:88003503472">8 (800) 350-34-72</a> — бесплатно по России</td></tr>
+<tr><td>Адрес</td><td>г. Уфа, бульвар Ибрагимова, 47/1</td></tr>
+<tr><td>Почта</td><td><a href="mailto:ubtczn@bashkortostan.ru">ubtczn@bashkortostan.ru</a></td></tr>
+<tr><td>Telegram</td><td><a href="https://t.me/czn_ufa" target="_blank">t.me/czn_ufa</a> — новости рынка труда и вакансии</td></tr>
+<tr><td>ВКонтакте</td><td><a href="https://vk.ru/cznufa" target="_blank">vk.ru/cznufa</a> — вакансии, обучение, советы</td></tr>
+</table>
+</div>
+
+<div class="section">
+<h2>🔎 Где искать вакансии — рабочие ссылки</h2>
 <ul class="clean">
-<li>Составь простое резюме: одна страница, честно, без «гениального опыта». Шаблон подскажет тьютор.</li>
-<li>Порталы вакансий: rabota.ru, hh.ru, SuperJob — плюс <a href="https://rabota.bashkortostan.ru" target="_blank">региональный банк вакансий Башкортостана</a>.</li>
-<li>Начни с практики: места, где ты проходил(а) практику, часто берут на работу.</li>
-<li>Устройся хотя бы на подработку во время учёбы — опыт ценят больше, чем пустую строку в резюме.</li>
+<li><a href="https://rabota.bashkortostan.ru/vacancy" target="_blank">Банк вакансий Башкортостана</a> — все вакансии от центров занятости республики</li>
+<li><a href="https://trudvsem.ru/vacancy/search?_regionIds=0200000000000" target="_blank">«Работа в России» (trudvsem.ru)</a> — федеральный портал вакансий, раздел Башкортостана</li>
+<li><a href="https://bashkortostan.superjob.ru/" target="_blank">SuperJob — Башкортостан</a> — вакансии от прямых работодателей, есть подработка</li>
+</ul>
+<div class="tip">💡 На портале «Работа в России» можно встать на учёт как безработный полностью онлайн — через учётную запись Госуслуг, без визита в центр занятости.</div>
+</div>
+
+<div class="section">
+<h2>💰 Особые гарантии при трудоустройстве</h2>
+<ul class="clean">
+<li>Если вы впервые ищете работу и встали на учёт как безработный, пособие в течение 6 месяцев выплачивается в размере средней зарплаты по региону — это значительно больше обычного пособия.</li>
+<li>Бесплатное профессиональное обучение или переобучение по направлению центра занятости.</li>
+<li>Стипендия на время обучения от центра занятости.</li>
+<li>Для впервые ищущих работу: помощь в составлении резюме и подготовке к собеседованию — бесплатно.</li>
+</ul>
+<div class="tip">💡 При обращении в центр занятости возьмите паспорт, СНИЛС и документ об образовании (диплом или справку из колледжа).</div>
+</div>
+
+<div class="section">
+<h2>⚠️ Как не попасть в неприятности</h2>
+<ul class="clean">
+<li>Работодатель обязан оформить трудовой договор в течение 3 рабочих дней. Работа «по договорённости» без договора — риск остаться без зарплаты.</li>
+<li>Просьба «оплатить оформление» или «внести залог» — верный признак мошенников. Настоящий работодатель никогда не берёт денег с работника.</li>
+<li>Сверяйте название компании в вакансии с её официальным сайтом, читайте отзывы сотрудников.</li>
+<li>Зарплата «в конверте» лишает вас больничных, отпусков и пенсии в будущем.</li>
 </ul>
 </div>
-<div class="section">
-<h2>🏢 Центр занятости населения (Уфа)</h2>
-<ul class="clean">
-<li>ГКУ «Республиканский центр занятости населения»: сайт <a href="https://rczn.bashkortostan.ru" target="_blank">rczn.bashkortostan.ru</a></li>
-<li>Телефон: <a href="tel:88003503472">8 (800) 350-34-72</a> (бесплатно)</li>
-<li>Адрес в Уфе: бульвар Ибрагимова, 47/1</li>
-<li>Пособие по безработице для впервые ищущих работу из числа выпускников интернатных учреждений — в течение <b>6 месяцев</b> в размере средней зарплаты по региону.</li>
-</ul>
-<div class="tip">💡 Для постановки на учёт нужна справка о заработке за 3 месяца (или её отсутствие — если опыта работы ещё нет) и паспорт. Встал на учёт — сохрани номер дела.</div>
+
+<div class="grid">
+<div class="card"><div class="ico">📄</div><h3>Резюме за вечер</h3><p>Один лист: учёба, практика, навыки, желание работать. На портале «Работа в России» резюме составляется по подсказкам — просто отвечаете на вопросы.</p></div>
+<div class="card"><div class="ico">🎤</div><h3>Собеседование</h3><p>Спокойствие и честность. Не знаете ответ — так и скажите: «пока не сталкивался, но быстро научусь». Для первой работы это лучший ответ.</p></div>
+<div class="card"><div class="ico">🕐</div><h3>Совмещение с учёбой</h3><p>Подработка на каникулах и по выходным — реальный способ закрыть часть расходов. Только следите, чтобы работа не мешала успеваемости.</p></div>
 </div>
-<div class="section">
-<h2>🧾 Оформление — что проверить</h2>
-<ul class="clean">
-<li>Трудовой договор обязателен, «работаем без оформления» — красный флаг.</li>
-<li>Зарплата не может быть ниже МРОТ, «испытательный срок без оплаты» — незаконно.</li>
-<li>Для обучающихся из числа детей-сирот действует гарантия: ежегодный оплачиваемый отпуск 31 календарный день.</li>
-<li>Нанимателю до 18 лет нужен лёгкий труд — если ты младше, проверь условия.</li>
-</ul>
-</div></div>
+</div>
 
 <footer><div class="container">Информационный ресурс для обучающихся, воспитывавшихся без попечения родителей · <a href="podderzhka.html">Связаться с тьютором</a><br>Проект в рамках ВКР · Уфа, Республика Башкортостан · 2026</div></footer>
 </body></html>
